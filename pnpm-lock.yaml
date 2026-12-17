@@ -122,8 +122,8 @@ importers:
   apps/web:
     dependencies:
       '@fullcalendar/daygrid':
-        specifier: ^6.1.21
-        version: 6.1.21(@fullcalendar/core@7.1.5(@full-ui/headless-calendar@7.1.4(temporal-polyfill@1.0.4))(temporal-polyfill@1.0.4))
+        specifier: ^6.1.22
+        version: 6.1.22(@fullcalendar/core@7.1.5(@full-ui/headless-calendar@7.1.4(temporal-polyfill@1.0.4))(temporal-polyfill@1.0.4))
       '@fullcalendar/interaction':
         specifier: ^6.1.22
         version: 6.1.22(@fullcalendar/core@7.1.5(@full-ui/headless-calendar@7.1.4(temporal-polyfill@1.0.4))(temporal-polyfill@1.0.4))
@@ -620,11 +620,6 @@ packages:
     peerDependencies:
       '@full-ui/headless-calendar': 7.1.5
       temporal-polyfill: ^1.0.7
-
-  '@fullcalendar/daygrid@6.1.21':
-    resolution: {integrity: sha512-QYb1y40RGYLlOxKpYWg8O+7njEnKnFG8Tt7qjnubJGR35s1phQg67E+81y2TyAbbm59p2JFOCXGDk9t6KDujIA==}
-    peerDependencies:
-      '@fullcalendar/core': ~6.1.21
 
   '@fullcalendar/daygrid@6.1.22':
     resolution: {integrity: sha512-cpom5+bAvsGG5nX+snsCtpMIyyhAr+QlseD9mhz5Vq7rMBTzx43mSkz6IBvQ3vz5h2idbDmT1cggEn/dzZwt9Q==}
@@ -5691,10 +5686,6 @@ snapshots:
     dependencies:
       '@full-ui/headless-calendar': 7.1.5(temporal-polyfill@1.0.4)
       temporal-polyfill: 1.0.4
-
-  '@fullcalendar/daygrid@6.1.21(@fullcalendar/core@7.1.5(@full-ui/headless-calendar@7.1.4(temporal-polyfill@1.0.4))(temporal-polyfill@1.0.4))':
-    dependencies:
-      '@fullcalendar/core': 7.1.5(@full-ui/headless-calendar@7.1.4(temporal-polyfill@1.0.4))(temporal-polyfill@1.0.4)
 
   '@fullcalendar/daygrid@6.1.22(@fullcalendar/core@7.1.5(@full-ui/headless-calendar@7.1.4(temporal-polyfill@1.0.4))(temporal-polyfill@1.0.4))':
     dependencies:
