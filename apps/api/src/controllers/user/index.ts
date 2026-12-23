@@ -14,7 +14,7 @@ export const getPickersController = async (req: Request, res: Response) => {
     return apiResponse(res, 200, "Pickers fetched", data);
   } catch (error) {
     console.log(error);
-    return res.status(500).json({ error });
+    return res.status(500).json({ message: 'Server error' });
   }
 };
 
@@ -31,7 +31,7 @@ export const userListController = async (req: Request, res: Response) => {
     return apiResponse(res, 200, "User list fetched", data);
   } catch (error) {
     console.log(error);
-    return res.status(500).json({ error });
+    return res.status(500).json({ message: 'Server error' });
   }
 };
 
@@ -58,7 +58,7 @@ export const userRegisterController = async (req: Request, res: Response) => {
     return apiResponse(res, 200, "User created", data);
   } catch (error) {
     console.log(error);
-    return res.status(500).json({ error });
+    return res.status(500).json({ message: 'Server error' });
   }
 };
 
@@ -70,7 +70,7 @@ export const userUpdateController = async (req: Request, res: Response) => {
     return apiResponse(res, 200, "User updated", data);
   } catch (error) {
     console.log(error);
-    return res.status(500).json({ error });
+    return res.status(500).json({ message: 'Server error' });
   }
 };
 
@@ -81,6 +81,6 @@ export const deleteUserController = async (req: Request, res: Response) => {
     return apiResponse(res, 200, "User deleted", data);
   } catch (error) {
     console.log(error);
-    return res.status(500).json({ error });
+    return res.status(500).json({ message: 'Server error' });
   }
 };

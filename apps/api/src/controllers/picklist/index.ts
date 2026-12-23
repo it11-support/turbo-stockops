@@ -17,7 +17,7 @@ export const getPickListController = async (req: Request, res: Response) => {
     return apiResponse(res, 200, "Picklist fetched", data);
   } catch (error) {
     console.log(error);
-    return res.status(500).json({ error });
+    return res.status(500).json({ message: 'Server error' });
   }
 };
 
@@ -37,7 +37,7 @@ export const storePickListController = async (req: Request, res: Response) => {
     return apiResponse(res, 200, "Picklist Created", data);
   } catch (error) {
     console.log(error);
-    return res.status(500).json({ error });
+    return res.status(500).json({ message: 'Server error' });
   }
 };
 
@@ -58,7 +58,7 @@ export const getPickListsController = async (req: Request, res: Response) => {
     return apiResponse(res, 200, "Picklist fetched", data);
   } catch (error) {
     console.log(error);
-    return res.status(500).json({ error });
+    return res.status(500).json({ message: 'Server error' });
   }
 };
 
@@ -71,7 +71,7 @@ export const getPickListDetailsController = async (
     const data = await getPickListDetailsService(Number(id));
     return apiResponse(res, 200, "Picklist detail fetched", data);
   } catch (error) {
-    return res.status(500).json({ error });
+    return res.status(500).json({ message: 'Server error' });
   }
 };
 
@@ -83,7 +83,7 @@ export const splitPickListController = async (req: Request, res: Response) => {
     return apiResponse(res, 200, "Picklist splited", data);
   } catch (error) {
     console.log(error);
-    return res.status(500).json({ error });
+    return res.status(500).json({ message: 'Server error' });
   }
 };
 
@@ -130,6 +130,6 @@ export const updatePrintStatusController = async (req: Request, res: Response) =
     const data = await updatePrintStatusService(Number(id));
     return apiResponse(res, 200, "Print status updated", data);
   } catch (error) {
-    return res.status(500).json({ error });
+    return res.status(500).json({ message: 'Server error' });
   }
 }
