@@ -10,11 +10,11 @@
     "db:generate": "cd apps/api && npx prisma generate"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.3",
-    "prettier": "^3.9.10",
-    "react-router": "^8.5.1",
-    "tailwindcss": "^4.3.3",
-    "turbo": "^2.11.10",
+    "@tailwindcss/vite": "^4.3.5",
+    "prettier": "^3.10.3",
+    "react-router": "^8.5.5",
+    "tailwindcss": "^4.3.5",
+    "turbo": "^2.11.17",
     "typescript": "7.0.2"
   },
   "packageManager": "pnpm@9.0.0",
@@ -23,6 +23,6 @@
   },
   "dependencies": {
     "node-cron": "^4.6.0",
-    "serve": "^14.2.6"
+    "serve": "^14.2.8"
   }
 }
